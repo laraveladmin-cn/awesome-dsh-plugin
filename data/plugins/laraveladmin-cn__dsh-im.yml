@@ -1,0 +1,7 @@
+url: https://github.com/laraveladmin-cn/dsh-im
+name: laraveladmin-cn/dsh-im
+category: notify
+icon: https://raw.githubusercontent.com/laraveladmin-cn/dsh-im/main/assets/logo-icon.png
+description:
+  en: 'Customized distribution of DSH-IM: connects 12 IM channels — Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp, iMessage, Matrix and the AI Office Connector — to DeepSeek Harness, with per-bot workspaces, models and agent presets, and 19-language documentation.'
+  zh: 'DSH-IM 定制发行版：把飞书、微信、钉钉、企微、QQ、Slack、Telegram、Discord、WhatsApp、iMessage、Matrix 与 AI Office Connector 共 12 个 IM 渠道接入 DeepSeek Harness；每个机器人独立工作区、模型与 Agent Preset，文档支持 19 种语言。'
